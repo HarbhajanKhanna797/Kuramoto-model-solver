@@ -1,0 +1,9 @@
+
+State Machine - |parallel_solver|controller:cp|present_state
+Name present_state.q_init present_state.q4 present_state.q3 present_state.q2 present_state.q1 present_state.q0 
+present_state.q0 0 0 0 0 0 0 
+present_state.q1 0 0 0 0 1 1 
+present_state.q2 0 0 0 1 0 1 
+present_state.q3 0 0 1 0 0 1 
+present_state.q4 0 1 0 0 0 1 
+present_state.q_init 1 0 0 0 0 1 

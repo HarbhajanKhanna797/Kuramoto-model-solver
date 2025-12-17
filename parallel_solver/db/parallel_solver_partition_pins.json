@@ -1,0 +1,1053 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "initial_phases[0]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[1]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[2]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[3]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[4]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[5]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[6]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[7]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[8]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[9]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[10]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[11]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[12]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[13]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[14]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[15]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[16]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[17]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[18]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[19]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[20]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[21]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[22]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[23]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[24]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[25]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[26]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[27]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[28]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[29]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[30]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[31]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[32]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[33]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[34]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[35]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[36]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[37]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[38]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[39]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[40]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[41]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[42]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[43]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[44]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[45]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[46]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[47]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[48]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[49]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[50]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[51]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[52]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[53]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[54]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[55]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[56]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[57]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[58]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[59]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[60]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[61]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[62]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[63]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[64]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[65]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[66]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[67]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[68]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[69]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[70]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[71]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[72]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[73]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[74]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[75]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[76]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[77]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[78]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[79]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[80]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[81]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[82]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[83]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[84]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[85]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[86]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[87]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[88]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[89]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[90]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[91]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[92]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[93]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[94]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[95]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[96]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[97]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[98]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[99]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[100]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[101]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[102]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[103]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[104]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[105]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[106]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[107]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[108]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[109]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[110]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[111]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[112]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[113]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[114]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[115]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[116]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[117]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[118]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[119]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[120]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[121]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[122]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[123]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[124]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[125]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[126]",
+					"strict" : false
+				},
+				{
+					"name" : "initial_phases[127]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[0]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[1]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[2]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[3]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[4]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[5]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[6]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[7]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[8]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[9]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[10]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[11]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[12]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[13]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[14]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[15]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[16]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[17]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[18]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[19]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[20]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[21]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[22]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[23]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[24]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[25]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[26]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[27]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[28]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[29]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[30]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[31]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[32]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[33]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[34]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[35]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[36]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[37]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[38]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[39]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[40]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[41]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[42]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[43]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[44]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[45]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[46]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[47]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[48]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[49]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[50]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[51]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[52]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[53]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[54]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[55]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[56]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[57]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[58]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[59]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[60]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[61]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[62]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[63]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[64]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[65]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[66]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[67]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[68]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[69]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[70]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[71]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[72]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[73]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[74]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[75]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[76]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[77]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[78]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[79]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[80]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[81]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[82]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[83]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[84]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[85]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[86]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[87]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[88]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[89]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[90]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[91]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[92]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[93]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[94]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[95]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[96]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[97]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[98]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[99]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[100]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[101]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[102]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[103]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[104]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[105]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[106]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[107]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[108]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[109]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[110]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[111]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[112]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[113]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[114]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[115]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[116]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[117]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[118]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[119]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[120]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[121]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[122]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[123]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[124]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[125]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[126]",
+					"strict" : false
+				},
+				{
+					"name" : "final_phases[127]",
+					"strict" : false
+				},
+				{
+					"name" : "all_converge_out",
+					"strict" : false
+				},
+				{
+					"name" : "done",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "reset",
+					"strict" : false
+				},
+				{
+					"name" : "start",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

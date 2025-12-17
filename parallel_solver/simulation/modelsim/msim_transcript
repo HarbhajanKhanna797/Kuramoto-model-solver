@@ -1,0 +1,167 @@
+# do parallel_solver_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Modifying /opt/intelFPGA_lite/20.1/modelsim_ase/linuxaloem/../modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+/home/harbhajan/Documents/ee224-project/parallel_solver {/home/harbhajan/Documents/ee224-project/parallel_solver/sine.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 20:50:07 on Nov 03,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/harbhajan/Documents/ee224-project/parallel_solver" /home/harbhajan/Documents/ee224-project/parallel_solver/sine.v 
+# -- Compiling module sine
+# 
+# Top level modules:
+# 	sine
+# End time: 20:50:07 on Nov 03,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+/home/harbhajan/Documents/ee224-project/parallel_solver {/home/harbhajan/Documents/ee224-project/parallel_solver/datapath.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 20:50:07 on Nov 03,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/harbhajan/Documents/ee224-project/parallel_solver" /home/harbhajan/Documents/ee224-project/parallel_solver/datapath.v 
+# -- Compiling module datapath
+# 
+# Top level modules:
+# 	datapath
+# End time: 20:50:07 on Nov 03,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+/home/harbhajan/Documents/ee224-project/parallel_solver {/home/harbhajan/Documents/ee224-project/parallel_solver/update.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 20:50:07 on Nov 03,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/harbhajan/Documents/ee224-project/parallel_solver" /home/harbhajan/Documents/ee224-project/parallel_solver/update.v 
+# -- Compiling module update
+# 
+# Top level modules:
+# 	update
+# End time: 20:50:07 on Nov 03,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+/home/harbhajan/Documents/ee224-project/parallel_solver {/home/harbhajan/Documents/ee224-project/parallel_solver/controller.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 20:50:07 on Nov 03,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/harbhajan/Documents/ee224-project/parallel_solver" /home/harbhajan/Documents/ee224-project/parallel_solver/controller.v 
+# -- Compiling module controller
+# 
+# Top level modules:
+# 	controller
+# End time: 20:50:07 on Nov 03,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+/home/harbhajan/Documents/ee224-project/parallel_solver {/home/harbhajan/Documents/ee224-project/parallel_solver/counter.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 20:50:07 on Nov 03,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/harbhajan/Documents/ee224-project/parallel_solver" /home/harbhajan/Documents/ee224-project/parallel_solver/counter.v 
+# -- Compiling module counter
+# 
+# Top level modules:
+# 	counter
+# End time: 20:50:07 on Nov 03,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+/home/harbhajan/Documents/ee224-project/parallel_solver {/home/harbhajan/Documents/ee224-project/parallel_solver/parallel_solver.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 20:50:07 on Nov 03,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/harbhajan/Documents/ee224-project/parallel_solver" /home/harbhajan/Documents/ee224-project/parallel_solver/parallel_solver.v 
+# -- Compiling module parallel_solver
+# 
+# Top level modules:
+# 	parallel_solver
+# End time: 20:50:07 on Nov 03,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+/home/harbhajan/Documents/ee224-project/parallel_solver {/home/harbhajan/Documents/ee224-project/parallel_solver/compute.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 20:50:07 on Nov 03,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/harbhajan/Documents/ee224-project/parallel_solver" /home/harbhajan/Documents/ee224-project/parallel_solver/compute.v 
+# -- Compiling module compute
+# 
+# Top level modules:
+# 	compute
+# End time: 20:50:07 on Nov 03,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+/home/harbhajan/Documents/ee224-project/parallel_solver {/home/harbhajan/Documents/ee224-project/parallel_solver/node.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 20:50:07 on Nov 03,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/harbhajan/Documents/ee224-project/parallel_solver" /home/harbhajan/Documents/ee224-project/parallel_solver/node.v 
+# -- Compiling module node
+# 
+# Top level modules:
+# 	node
+# End time: 20:50:07 on Nov 03,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+/home/harbhajan/Documents/ee224-project/parallel_solver {/home/harbhajan/Documents/ee224-project/parallel_solver/initial_phase.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 20:50:07 on Nov 03,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/harbhajan/Documents/ee224-project/parallel_solver" /home/harbhajan/Documents/ee224-project/parallel_solver/initial_phase.v 
+# -- Compiling module initial_phase
+# 
+# Top level modules:
+# 	initial_phase
+# End time: 20:50:07 on Nov 03,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+/home/harbhajan/Documents/ee224-project/parallel_solver {/home/harbhajan/Documents/ee224-project/parallel_solver/tb_parallel_solver.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 20:50:07 on Nov 03,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/harbhajan/Documents/ee224-project/parallel_solver" /home/harbhajan/Documents/ee224-project/parallel_solver/tb_parallel_solver.v 
+# -- Compiling module tb_parallel_solver
+# 
+# Top level modules:
+# 	tb_parallel_solver
+# End time: 20:50:07 on Nov 03,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs="+acc"  tb_parallel_solver
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=""+acc"" tb_parallel_solver 
+# Start time: 20:50:07 on Nov 03,2025
+# Loading work.tb_parallel_solver
+# Loading work.parallel_solver
+# Loading work.controller
+# Loading work.datapath
+# Loading work.counter
+# Loading work.node
+# Loading work.initial_phase
+# Loading work.compute
+# Loading work.sine
+# Loading work.update
+# ** Warning: (vsim-3015) [PCDPC] - Port size (2) does not match connection size (32) for port 'index'. The port definition is at: /home/harbhajan/Documents/ee224-project/parallel_solver/node.v(17).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_parallel_solver/DUT/dp/nodes[0]/oscillator File: /home/harbhajan/Documents/ee224-project/parallel_solver/datapath.v Line: 48
+# ** Warning: (vsim-3015) [PCDPC] - Port size (2) does not match connection size (32) for port 'index'. The port definition is at: /home/harbhajan/Documents/ee224-project/parallel_solver/node.v(17).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_parallel_solver/DUT/dp/nodes[1]/oscillator File: /home/harbhajan/Documents/ee224-project/parallel_solver/datapath.v Line: 48
+# ** Warning: (vsim-3015) [PCDPC] - Port size (2) does not match connection size (32) for port 'index'. The port definition is at: /home/harbhajan/Documents/ee224-project/parallel_solver/node.v(17).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_parallel_solver/DUT/dp/nodes[2]/oscillator File: /home/harbhajan/Documents/ee224-project/parallel_solver/datapath.v Line: 48
+# ** Warning: (vsim-3015) [PCDPC] - Port size (2) does not match connection size (32) for port 'index'. The port definition is at: /home/harbhajan/Documents/ee224-project/parallel_solver/node.v(17).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_parallel_solver/DUT/dp/nodes[3]/oscillator File: /home/harbhajan/Documents/ee224-project/parallel_solver/datapath.v Line: 48
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+# --- Testbench Started ---
+# Start signal pulsed. Waiting for 'done'...
+# 
+# --- Simulation Complete! ---
+# REASON: System converged to epsilon.
+# 
+# --- Initial Phases ---
+#   Phase[0]:   84331485 (float: 0.628319 rad)
+#   Phase[1]:  295160199 (float: 2.199115 rad)
+#   Phase[2]:  505988913 (float: 3.769911 rad)
+#   Phase[3]:  716817627 (float: 5.340708 rad)
+# 
+# --- Final Phases ---
+#   Phase[0]:  211953145 (float: 1.579174 rad)
+#   Phase[1]:  211287241 (float: 1.574213 rad)
+#   Phase[2]:  631373166 (float: 4.704097 rad)
+#   Phase[3]:  631800651 (float: 4.707282 rad)
+# 
+# --- Testbench Finished ---
+# ** Note: $finish    : /home/harbhajan/Documents/ee224-project/parallel_solver/tb_parallel_solver.v(97)
+#    Time: 57025 ns  Iteration: 3  Instance: /tb_parallel_solver
+# 1
+# Break in NamedBeginStat stimulus_block at /home/harbhajan/Documents/ee224-project/parallel_solver/tb_parallel_solver.v line 97
+# 
+# stdin: <EOF>
+# End time: 20:50:22 on Nov 03,2025, Elapsed time: 0:00:15
+# Errors: 0, Warnings: 4
